@@ -31,7 +31,7 @@
 .menu{  
   width: 320px;         
   height: 100dvh;       
-  overflow: auto;       
+  overflow: hidden;       
   box-shadow: 12px 0 28px rgba(27,40,56,.10);
 }
 
@@ -134,7 +134,7 @@ span {
 
 .footer {
   margin-left: 24px;
-  margin-top: 279px;
+  margin-top: 89px;
 }
 
 
